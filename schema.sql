@@ -1,0 +1,15 @@
+CREATE TABLE vendors (
+ id SERIAL PRIMARY KEY,
+ name VARCHAR(255),
+ email VARCHAR(255),
+ company VARCHAR(255),
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE orders (
+ id SERIAL PRIMARY KEY,
+ vendor_id INT,
+ amount DECIMAL,
+ status VARCHAR(50),
+ created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
